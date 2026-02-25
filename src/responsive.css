@@ -1,0 +1,97 @@
+/* ====== UNIVERSAL RESET ====== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ====== BODY RESPONSIVE ====== */
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+    font-family: sans-serif;
+}
+
+/* ====== IMAGES RESPONSIVE ====== */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ====== UNIVERSAL CONTAINER ====== */
+.container,
+.main,
+.wrapper,
+.section,
+.box {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+}
+
+/* ====== FLEX → MOBILE STACK ====== */
+.row,
+.flex,
+.flex-row {
+    display: flex;
+    gap: 10px;
+}
+
+.grid {
+    display: grid;
+    gap: 10px;
+}
+
+/* ====== DESKTOP LAYOUT ====== */
+@media (min-width: 768px) {
+    .row,
+    .flex,
+    .flex-row {
+        flex-direction: row;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ====== MOBILE LAYOUT ====== */
+@media (max-width: 767px) {
+    .row,
+    .flex,
+    .flex-row {
+        flex-direction: column;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card,
+    .box,
+    .content,
+    .news-card,
+    .weather-card {
+        width: 100% !important;
+    }
+
+    .header,
+    .navbar,
+    .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .title,
+    h1,
+    h2,
+    h3 {
+        font-size: 20px;
+    }
+
+    .btn,
+    button {
+        width: 100%;
+    }
+}
